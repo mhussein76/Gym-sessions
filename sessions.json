@@ -90,6 +90,20 @@
      "path": "sessions/arms-2026-11-19/"
     }
    ]
+  },
+  {
+   "id": "back-biceps",
+   "name": "Class Back & Biceps",
+   "ar": "ظهر وبايسبس",
+   "icon": "💪",
+   "sessions": [
+    {
+     "title": "حصة ظهر وبايسبس",
+     "date": "28/11/2026",
+     "summary": "ظهر (سحب علوي + تجديف كابل + تجديف دمبل) + بايسبس (EZ + Hammer + كابل)، 6 تمارين",
+     "path": "sessions/back-biceps-2026-11-28/"
+    }
+   ]
   }
  ]
 }
