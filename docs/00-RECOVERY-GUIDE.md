@@ -6,7 +6,7 @@ Last updated: 01/12/2026. Owner: Mohamed Hussein (Doha). Claude is his gym coach
    - `sessions/<class>-<date>/index.html` + `img/` = every session page, pictures and GIFs
    - `sessions.json` = classes and session list; `index.html`, `class.html` = landing pages
    - `tools/gif-generators/*.py` = scripts that draw all Claude-made exercise GIFs; `tools/skill-gym-session-interactive-page.md` = the skill copy
-   - `library/<group>/` = GIF LIBRARY: ready GIFs he shares or cuts from videos, kept for future sessions (now: `library/cable-waist/`, 4 oblique cable moves)
+   - `library/<group>/` = GIF LIBRARY: ready GIFs he shares or cuts from videos, kept for future sessions (now: `library/cable-waist/` 4 oblique cable moves; `library/lat-pulldown-grips/` 5 lat pulldown grips)
    - `docs/` = copies of history, recovery guide and library notes
 2. **This Claude project (GYM CLASSES), folder `gym/`**
    - `skill-gym-session-interactive-page.md`, `gym-sessions-history.md`, `memory-coach-history-and-health-notes.md`, `CLAUDE-rules.md`, `cable-waist-gif-library.md`, this guide
