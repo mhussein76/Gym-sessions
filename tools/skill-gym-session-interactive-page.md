@@ -57,6 +57,9 @@ Per exercise card, in this order:
 - Live coaching: he trains alone; he may ask by voice while playing (weights per set, form). Give short answers: weight, reps, what to fix. Back arching on overhead extension and leg lowers: small range, ribs down, one foot forward. Cable stack steps 10/15/20 (no 2.5).
 - Results go to: project history doc, memory file, local folder history, skill (this file). Add MyZone numbers.
 
+## GIF library rule (01/12/2026)
+Whenever he shares a good GIF or a video to cut from, save it in ALL places: GitHub library/<group>/ (+ README), local 06 GIF Library/<group>/, project note gym/<group>-gif-library.md, memory line. Name them descriptively (not official names). Check the library first when building a new session and reuse; show him GIFs before adding to a page.
+
 ## Weekly rhythm
 Each muscle group every 5-7 days. 26/11 chest+shoulder (moved from 25/11), 27/11 back + biceps.
 
