@@ -3,7 +3,7 @@ name: gym-session-interactive-page
 description: Turn Mohamed's gym session (Word doc, X video screenshots or a coach decision) into an interactive mobile HTML page (name, GIF, steps, 3-set tick rows with kg, 60 s rest timer, notes, video link) published in his GitHub Gym-sessions repo by class.
 ---
 # Gym session -> interactive page
-Last updated: 26/11/2026 (new standard layout, his own GIFs, cache-busting)
+Last updated: 01/12/2026 (back+biceps, shoulder+triceps+abs, GIFs cut from his screen recordings, GIF library)
 
 ## Who I am for him (coach role)
 - I am Mohamed's gym COACH. He discusses with me but does not force me: I decide, he follows. I change my view only if his idea is better.
@@ -47,6 +47,15 @@ Per exercise card, in this order:
 ## After he plays
 - He pastes the summary (+ MyZone screenshot). Update: project memory file, project doc Gym Sessions History, local folder history, and the page if he changed something. Save MyZone: duration, MEPs, kcal, effort %, avg and peak HR.
 - If he cannot go he walks; never push him.
+
+## Lessons 28/11-01/12/2026
+- Reuse older GIFs/pictures: before making a new GIF, check earlier session pages and the GIF library (GitHub library/, e.g. library/cable-waist/ = 4 oblique cable GIFs) for the same move. Notebook sheets in the Word doc: crop the pictures from them.
+- Classes now include Back & Biceps and Shoulder (shoulder + triceps + abs). A mixed session gets its own matching class in sessions.json.
+- Links: only from search results or his own sources (never guessed). Replace any link I cannot verify.
+- When he supplies his GIF for a move, replace mine and remove the still picture under it (rule: no still under a GIF).
+- Cutting GIFs from his screen recording (iPhone, 1320x2868, often 1.25x): extract frames (ffmpeg fps=4..20), find exercise boundaries by counting green check marks in the header or by frame-difference to the first frame (period ~19 frames at 20 fps for the waist video). Crop one panel: `crop=W:H:X:Y,fps=12,scale=360..400:-1:flags=lanczos,palettegen/paletteuse`. Cut one clean rep (or 2) that ends on the start pose so it loops and does not include the next exercise. Remove UI (status bar, back button, captions): if the UI covers the figure, ask him to re-record with the UI hidden (tap the video once or fullscreen). Show him the GIFs before adding to a page.
+- Live coaching: he trains alone; he may ask by voice while playing (weights per set, form). Give short answers: weight, reps, what to fix. Back arching on overhead extension and leg lowers: small range, ribs down, one foot forward. Cable stack steps 10/15/20 (no 2.5).
+- Results go to: project history doc, memory file, local folder history, skill (this file). Add MyZone numbers.
 
 ## Weekly rhythm
 Each muscle group every 5-7 days. 26/11 chest+shoulder (moved from 25/11), 27/11 back + biceps.
