@@ -1,15 +1,15 @@
 # GYM CLASSES: recovery guide (if the laptop or any account is lost)
-Last updated: 01/12/2026. Owner: Mohamed Hussein (Doha). Claude is his gym coach.
+Last updated: 02/12/2026. Owner: Mohamed Hussein (Doha). Claude is his gym coach.
 
 ## Where every piece of the experience lives (4 copies, always kept in sync)
 1. **GitHub repo mhussein76/Gym-sessions** (site https://mhussein76.github.io/Gym-sessions/)
    - `sessions/<class>-<date>/index.html` + `img/` = every session page, pictures and GIFs
    - `sessions.json` = classes and session list; `index.html`, `class.html` = landing pages
    - `tools/gif-generators/*.py` = scripts that draw all Claude-made exercise GIFs; `tools/skill-gym-session-interactive-page.md` = the skill copy
-   - `library/<group>/` = GIF LIBRARY: ready GIFs he shares or cuts from videos, kept for future sessions (now: `library/cable-waist/` 4 oblique cable moves; `library/lat-pulldown-grips/` 5 lat pulldown grips)
+   - `library/<group>/` = GIF LIBRARY: ready GIFs he shares or cuts from videos, kept for future sessions (now: `library/cable-waist/` 4 oblique cable moves; `library/lat-pulldown-grips/` 5 lat pulldown grips; `library/legs/` his leg GIFs; `library/hip-abduction/` 4 glute positions + combined; `library/hip-adduction/` inner thigh machine)
    - `docs/` = copies of history, recovery guide and library notes
 2. **This Claude project (GYM CLASSES), folder `gym/`**
-   - `skill-gym-session-interactive-page.md`, `gym-sessions-history.md`, `memory-coach-history-and-health-notes.md`, `CLAUDE-rules.md`, `cable-waist-gif-library.md`, this guide
+   - `skill-gym-session-interactive-page.md`, `gym-sessions-history.md`, `memory-coach-history-and-health-notes.md`, `CLAUDE-rules.md`, `cable-waist-gif-library.md`, `lat-pulldown-grips-gif-library.md`, `legs-gif-library.md`, `hip-abduction-gif-library.md`, `hip-adduction-gif-library.md`, this guide
 3. **Local laptop folder** `C:\Users\mhuss\Documents\Claude GYM Sessions DB` (CLAUDE.md, 01 Daily Logs, 03 Skills, 04 Gym Tracking, 05 GIF Scripts, 06 GIF Library, his Word docs)
 4. **Claude memory**: /areas/gym-sessions.md (project copy), /areas/gym-coach-history.md, /topics/gym-health-notes.md
 
@@ -33,5 +33,5 @@ Whenever Mohamed finds a good GIF (or a video to cut GIFs from) he shares it for
 ## Classes on the site
 Cardio, Chest & Back, Chest & Shoulder, Chest, Back, Back & Biceps, Shoulder, Legs, Arms.
 
-## Next plan (as of 01/12/2026)
-01/12 cycle class (45 min). Then legs or back per his choice.
+## Next plan (as of 02/12/2026)
+02/12 legs session (7 exercises incl. Hip Adduction). After it: record his summary + MyZone, then back or chest per his choice.
