@@ -1,0 +1,25 @@
+src=open('make_six.py',encoding='utf8').read()
+exec(src[:src.index('# ---------- pressing')])
+import math
+exec(open('make_legs.py',encoding='utf8').read().split("def inset")[0].split("exec(src")[1].split("\n",1)[1])
+def smith(p,label):
+    im,d=mkimg()
+    sx=cx-6;A=(cx+14,404)
+    # Smith machine rails + floor
+    rect(d,sx-2,196,sx+4,408,MC,3);rect(d,sx+34,196,sx+40,408,MC,3);rect(d,cx-70,404,cx+90,412,MC,3)
+    lean=L(4,32,p);hy=L(280,346,p)
+    H=(sx-78*math.sin(math.radians(lean))*0.9-2,hy)
+    sh=(H[0]+78*math.sin(math.radians(lean)),H[1]-78*math.cos(math.radians(lean)))
+    head=(sh[0]+10*math.sin(math.radians(lean)),sh[1]-30)
+    K=ik2(H,A,64,64,key=lambda c:-c[0])
+    capsule(d,H,K,28,19,SK);capsule(d,K,A,19,13,SK);capsule(d,A,(A[0]+22,A[1]+2),11,9,SK)
+    capsule(d,H,sh,34,36,SK);d.ellipse([(head[0]-16)*SS,(head[1]-16)*SS,(head[0]+16)*SS,(head[1]+16)*SS],fill=SK)
+    # bar across the shoulders (seen from the side) with the Smith carriage
+    by=sh[1]-2;rect(d,sx-8,by-8,sx+46,by+8,STEEL,6);disc(d,(sx+16,by),9,(60,70,90,255))
+    hand=(sx+24,by-10);E=ik2(sh,hand,40,40,key=lambda c:c[1])
+    capsule(d,sh,E,15,11,SK2);capsule(d,E,hand,11,9,SK2)
+    ov,o=newov(im);qi=L(.3,1,p)
+    mid=((H[0]+K[0])/2,(H[1]+K[1])/2);el(o,mid[0]+6,mid[1]-4,28,9,qi,rot=deg(H,K))
+    el(o,H[0]-8,H[1]+4,15,13,L(.3,1,p))
+    return finish(im,ov,"Smith Machine Bar Squat (side view)",label,[("Quads",qi),("Glutes",L(.3,1,p))])
+run("smith-squat",smith,0,1,"Bar on the upper back, feet slightly forward","Thighs about parallel. Chest up, knees follow toes","1. Sit back and down, control the descent","2. Push through the whole foot to stand")
