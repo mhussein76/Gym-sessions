@@ -74,9 +74,9 @@ ol.steps li{margin:3px 0}
 
 <div id="timer">
   <span class="t" id="tt">00:00</span>
-  <button class="btn" data-s="60">راحة 60ث</button>
+  <button class="btn" data-s="30">راحة 30ث</button>
+  <button class="btn" data-s="60">60ث</button>
   <button class="btn" data-s="90">90ث</button>
-  <button class="btn" data-s="30">30ث</button>
   <button class="btn ghost" id="tstop">إيقاف</button>
 </div>
 <div id="zoom"><img alt=""></div>
@@ -130,7 +130,7 @@ app.addEventListener("click",ev=>{
   const c=ev.target.closest(".chip");
   if(c){const id=c.dataset.id,i=+c.dataset.i;const a=S[id]||[];a[i]=!a[i];S[id]=a;save();
     const was=window.scrollY;render();window.scrollTo(0,was);
-    if(a[i])startT(60);return}
+    if(a[i])startT(30);return}
   if(ev.target.id==="copy"){
     let t="حصة كتف وذراع وبطن — 23/12/2026\n";
     EX.forEach(e=>{const on=S[e.id]||[],w=S[e.id+"_w"]||[];
