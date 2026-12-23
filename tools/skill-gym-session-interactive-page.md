@@ -30,10 +30,10 @@ Per exercise card, in this order:
 
 ## Page rules (Arabic, RTL, dark, mobile first)
 - Self-contained index.html + img/ . Header with title/date/exercise count, progress bar.
-- 3 sets per exercise (never 4). Ticking a chip starts an automatic 60 s rest timer. Card turns green when all sets are ticked.
+- 3 sets per exercise (never 4). Ticking a chip starts an automatic 30 s rest timer (his choice from 23/12/2026; startT(30), buttons 30/60/90). Card turns green when all sets are ticked.
 - Combined sets: reps as "4x10" and positions as steps.
 - Notes per exercise + session notes + "نسخ ملخص الحصة" copy button (clipboard in click handler, fallback textarea). Summary text e.g. `1. Bench Press: tick 60 kg | no | no`.
-- Rest blocks + fixed bottom timer (30s/90s/60s, beep+vibrate, try/catch). Tap picture/GIF to zoom. Summary table + reset (two-tap confirm, no confirm()/alert()).
+- Rest blocks + fixed bottom timer (30s/60s/90s, beep+vibrate, try/catch). Tap picture/GIF to zoom. Summary table + reset (two-tap confirm, no confirm()/alert()).
 - localStorage in try/catch, one key per session (ticks and kg survive page updates).
 - Barbell moves: label kg as plates per side + bar weight.
 - Image URLs carry ?v=N: the browser kept my OLD GIF after he gave his own until I added it.

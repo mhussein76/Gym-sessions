@@ -1,6 +1,6 @@
 # Gym Sessions History (Mohamed)
 Last updated: 19/12/2026. Same content is kept in Claude memory (/areas/gym-sessions.md and the project copy), GitHub docs/ and the local folder.
-He plays 3 sets per exercise and picks the weight by feel. Rest: one 60 s auto timer after each set.
+He plays 3 sets per exercise and picks the weight by feel. Rest: one auto timer after each set (60 s until 22/12/2026; 30 s from 23/12/2026 by his choice).
 
 ## Where everything is saved
 - Session pages: GitHub repo mhussein76/Gym-sessions (site https://mhussein76.github.io/Gym-sessions/), one folder per session under sessions/. Skill copy in tools/, docs in docs/, GIF library in library/.
